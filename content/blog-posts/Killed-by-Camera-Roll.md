@@ -4,7 +4,7 @@ title: "How to Get Killed by Your Camera Roll"
 date: 2026-10-11
 description: A real-world example of viewing metadata with exiftool.
 tags:
-  - digital-forensics
+  - forensics
 ---
 
 At some point in your life you've heard the word "metadata" in the news. But what is it exactly? Who would want your metadata? And why should you care? In this blog post, I will be using a real-life photo as an example of what kind of data can be extracted from your camera roll. The photo is from a Tyler Childers concert I attended with my sister back in 2023 (and we'll be able to confirm this further down).
@@ -174,6 +174,6 @@ Under *Allow Location Access*, select **Never**.
 
 On Andriod, the settings names and locations may vary between phones. As a general rule, find the camera app and select the Settings icon. From there find the "GPS Location Info" or "Locations Tags" setting and disable it. Alternatively, you can outright disable Location Services under the phone's general Settings app.
 
-Do you always need to post ASAP? No. You don't. A simple but effective mitigation is to simply stop posting photos/videos the second you take them. Instead of immediately posting your international trip to your Instagram story, post them to your profile once you're back home. Beyond the potential GPS coordinates embedded in media, someone can determine your location based on what can be phyiscally seen. That in correlation with the timing of your post could put you at risk. This type of OSINT is a skill you can develop. If you haven't heard of [Geoguesser](https://www.geoguessr.com/), I'd highly recommend you do a search on YouTube for the best geoguessers in the world. With the advent of AI/ML, this becomes even easier to do for the layman.
+Do you always need to post ASAP? No. You don't. A simple but effective mitigation is to simply stop posting photos/videos the second you take them. Instead of immediately posting your international trip to your Instagram story, post them to your profile once you're back home. Beyond the potential GPS coordinates embedded in media, someone can determine your location based on what can be physically seen. That in correlation with the timing of your post could put you at risk. This type of OSINT is a skill you can develop. If you haven't heard of [Geoguesser](https://www.geoguessr.com/), I'd highly recommend you do a search on YouTube for the best geoguessers in the world. With the advent of AI/ML, this becomes even easier to do for the layman.
 
 The metadata of files you generate are the digital breadcrumbs used by advertisers and adversaries to determine your patterns of life, your personal network, even your next move. By using `exiftool` you can check your own digital footprint, as well as glean information from any file you come across.

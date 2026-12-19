@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "20f1922dac35122e",
+        "id": "b74ad9e10c0aa57b",
         "type": "tabs",
         "children": [
           {
-            "id": "e83df905d0986282",
+            "id": "0802b78273d2ae94",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -184,7 +184,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "e83df905d0986282",
+  "active": "0802b78273d2ae94",
   "lastOpenFiles": [
     "content/index.md",
     "public/tags/index-og-image.webp",
@@ -193,24 +193,26 @@
     "public/tags/powershell-og-image.webp",
     "public/tags/windows-og-image.webp",
     "public/tags/ctf-og-image.webp",
-    "public/tags/digital-forensics-og-image.webp",
+    "public/tags/forensics-og-image.webp",
     "public/tags/cert-og-image.webp",
-    "public/blog-posts/index-og-image.webp",
     "public/index-og-image.webp",
-    "public/img/pg-spx-privesc",
+    "public/blog-posts/index-og-image.webp",
     "public/static/giscus/light.css",
     "public/static/giscus/dark.css",
     "public/static/giscus",
+    "public/img/pg-spx-privesc",
     "public/img/pg-craft-walkthrough",
     "public/img/killed-by-camera-roll",
     "public/img/journey-to-oscp",
     "public/img",
     "public/static/contentIndex.json",
     "public/index.xml",
+    "content/blog-posts/index.md",
     "content/blog-posts/When-Shells-Stabilize.md",
     "content/blog-posts/PG-SPX-PrivEsc.md",
     "content/blog-posts/PG-Craft-Walkthrough.md",
     "content/blog-posts/Killed-by-Camera-Roll.md",
-    "content/blog-posts/Journey-to-OSCP.md"
+    "content/blog-posts/Journey-to-OSCP.md",
+    "content/crto/malware-essentials/Introduction.md"
   ]
 }

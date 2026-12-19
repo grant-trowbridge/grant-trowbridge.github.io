@@ -1,21 +1,30 @@
 ---
 title: Welcome!
 date: 2025-07-07
-modified: 2026-11-02
 ---
-This is my Cybersecurity blog covering all things security-related. Specific blog posts can be found using the graph view to the right (bottom of the page if you're on mobile), or by clicking [[blog-posts|here.]]
+This is my Cybersecurity blog covering all things security-related!
+
+# Navigation
+
+Use the **Explorer** or **Graph View** to find your way around the site. Click [[/blog-posts/index|here]] for all of my latest blog posts.
+
+Use the [[/tags/|tags]] page to find posts covering specific topics.
 
 Continue further down to review my digital resume.
 
 # Field Experience
-
-🚧 **Under Construction** 🚧
 
 ## BAH
 
 **Cyber Warfare Engineer/Developer III: Jun 2026 - Present**
 
 After [[Journey-to-OSCP|passing my OSCP exam]] on November 19th, 2025, I decided to start angling for an offensive security job. While applying for new jobs in April and May of 2026, I received a callback from a [Booz Allen Hamilton](https://www.boozallen.com/) recruiter and the rest is history. Here I use my newly minted skills to help build lab environments and documentation to support OCO (Offensive Cyber Operations) exercises.
+
+**Accomplishments**
+
+- Created Quartz GitHub repository w/ Pages site to convert project markdown notes into an internal Wiki via CI/CD.
+- Developed lab updates to introduce new exploitation paths for testbeds.
+- Provided troubleshooting and exploitation instruction to military units on exercise.
 
 ## SRC
 
